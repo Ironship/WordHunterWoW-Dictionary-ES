@@ -38,3 +38,21 @@ if (flavor == "classic" or flavor == "sod" or flavor == "forever") and type(vers
 sources["multilanguage-mop-classic"] = { label = "MultiLanguage MoP Classic", sourceFlavor = "mop-classic", sourceVersionUnverified = true, bilingualPairVerified = false, voiceUnavailable = true, loaded = false, viewLabel = "ML MoP", locales = { esES = {}, esMX = {} }, localeSources = { esES = { revision = "43f9fbd8d6ef431bbee0c8b38069f29438f2e21d", repository = "https://github.com/rubenzantingh/MultiLanguage-es", path = "Database/Quests/quests.lua", sha256 = "53e416440263b53f8a124cb9ff31edbac8ceb7de777beaf1f6d7ac16914d2f81" }, esMX = { revision = "d48133fa10b045b29203d0e061cbab1f44852f70", repository = "https://github.com/rubenzantingh/MultiLanguage-mx", path = "Database/Quests/quests.lua", sha256 = "5fd80aad300c7d3586eaebeda57915bc5d0847178b41f117ad998b3f89b3bc7e" } } }
 end
 end
+do
+local addon = WordHunterWoW_Addon
+local compat = addon and addon.Compat
+local flavor = compat and compat.GameFlavor and compat.GameFlavor()
+local version = GetBuildInfo and GetBuildInfo()
+if (flavor == "classic" or flavor == "sod" or flavor == "forever") and type(version) == "string" and version:match("^3%.%d+%.%d+$") then
+sources["multilanguage-wrath"] = { label = "MultiLanguage Wrath", sourceFlavor = "wrath", sourceVersionUnverified = true, bilingualPairVerified = false, voiceUnavailable = true, loaded = false, viewLabel = "ML Wrath", locales = { esES = {} }, localeSources = { esES = { revision = "cac1e8ceb4c662f794137cc32623eeb95d6f3476", repository = "https://github.com/rubenzantingh/MultiLanguage-es", path = "Database/quests.lua", sha256 = "f914dab7e84e12f02a5c0b3c7a6780ada3901eccd9c881a425d6cbb654cbe284" } } }
+end
+end
+do
+local addon = WordHunterWoW_Addon
+local compat = addon and addon.Compat
+local flavor = compat and compat.GameFlavor and compat.GameFlavor()
+local version = GetBuildInfo and GetBuildInfo()
+if (flavor == "classic" or flavor == "sod" or flavor == "forever") and type(version) == "string" and version:match("^4%.%d+%.%d+$") then
+sources["multilanguage-cata"] = { label = "MultiLanguage Cataclysm", sourceFlavor = "cata", sourceVersionUnverified = true, bilingualPairVerified = false, voiceUnavailable = true, loaded = false, viewLabel = "ML Cata", locales = { esES = {}, esMX = {} }, localeSources = { esES = { revision = "1c20e376637682c5b47698e4665458f28447b42a", repository = "https://github.com/rubenzantingh/MultiLanguage-es", path = "Database/Quests/quests.lua", sha256 = "41d352b1bcd3a3cada9e3a3c1031756b713dc59a8931096de9304a649901a0f8" }, esMX = { revision = "bc8e5b7f8140f26c6e36540397c40447114e6d0c", repository = "https://github.com/rubenzantingh/MultiLanguage-mx", path = "Database/Quests/quests.lua", sha256 = "7a8903525b4aed1a19b031dc32a4fda3d46afafc9727b6d001ad5aa71dedc5b3" } } }
+end
+end
