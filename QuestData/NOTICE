@@ -1,0 +1,3 @@
+QuestData for WordHunterWoW-Dictionary-ES (esES + esMX).
+
+Reference libraries: MultiLanguage by Ruben Zantingh (upstream licence: "All rights reserved"), used with the permission reported by the project owner (see pack NOTICE); snapshots and hashes in source-manifest.json. Native Classic bucket (esES): pfQuest by Eric Mauser (Shagu), pinned revision 104f35678ca39ab1fb78b655f815cc7016f5e0c8 (MIT; LICENSE). Only field-level cleanup was applied; no quest text was machine-translated or generated. All game names and quest text originate from World of Warcraft by Blizzard Entertainment.
