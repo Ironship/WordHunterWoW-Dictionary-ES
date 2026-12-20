@@ -47,6 +47,36 @@ Further modification by Ironship, 14 November 2026:
     same way for single words: 1,813 and 1,525 were added. Names of items, spells and NPCs
     were not taken.
 
+Additional modification by Ironship, 20 December 2026:
+
+  * The quest and entity corpus was rebuilt from current MultiLanguage
+    snapshots (Retail esES: rubenzantingh/MultiLanguage-es@01e634fa80fbd3d2fb6dbc8b9dc08c59e1fe599f;
+    Retail esMX: rubenzantingh/MultiLanguage-mx@1c58eb50ff1983c6852e0573943610199609745c;
+    Classic Era: rubenzantingh/MultiLanguage@949eae38ce2764df383a40f272308fb5e2e6ffa8;
+    Burning Crusade Classic (esES only): rubenzantingh/MultiLanguage@fe999319f2c9c4c3cdd1bc60c8ae711c079b175f;
+    Mists of Pandaria Classic esES: rubenzantingh/MultiLanguage-es@43f9fbd8d6ef431bbee0c8b38069f29438f2e21d;
+    Mists of Pandaria Classic esMX: rubenzantingh/MultiLanguage-mx@d48133fa10b045b29203d0e061cbab1f44852f70),
+    under the same author permission reported above. Item/spell/NPC
+    descriptions (additional_info/subname) were read this time as well as
+    quest title/description/objectives/progress/completion; fields identical
+    to their English counterpart were skipped. 18,033 (esES) and 17,029
+    (esMX) single words the dictionary did not hold were added; 1,307 (esES)
+    and 1,053 (esMX) corpus tokens were deliberately not taken (source
+    artifacts, English residue, and tokens rejected in the manual audit).
+    As above, no quest sentence is shipped by the dictionary itself.
+  * Glosses for the additions came from, in order: official English names
+    aligned from the parallel English entity/quest data, Wiktionary
+    translations (via Kaikki/Wiktextract extractions of the Spanish and
+    English editions; Wiktionary data is CC BY-SA 4.0 / GFDL, see
+    https://kaikki.org), the MUSE bilingual dictionaries (Facebook AI;
+    CC BY-NC 4.0 — single-word translation pairs only), and Helsinki-NLP
+    MarianMT models (Apache-2.0) for the remainder. The 1,500 most frequent
+    additions per variant and the suspicious identical-gloss legacy entries
+    were then read through in quest context by audit passes for this project.
+  * 621 (esES) and 673 (esMX) legacy curated rows that were never shipped
+    (English-to-English residue absent from the corpus) were removed from
+    the curated files; they were not part of the shipped dictionaries.
+
 World of Warcraft content and materials are trademarks and copyrights of
 Blizzard Entertainment or its licensors. This addon is not affiliated with or
 endorsed by Blizzard Entertainment, and the GNU General Public License above
